@@ -2,6 +2,14 @@
 
 ## Progress Log
 
+### [Phase5.1] Full test suite for notify.py — all tests passing
+- Date: 2026-02-26
+- Status: COMPLETE
+- 6 tests written covering: success, HTTP error, connection error, missing config, convenience wrappers, manual_step priority
+- All 6 tests pass with: python -m pytest tests/ -v
+- Note: use `python -m pytest` (not bare `pytest`) to ensure requests is available
+- Commit: test: full test suite for notify.py — all tests passing
+
 ### [Phase4.1] First-run setup wizard and config validation script
 - Date: 2026-02-26
 - Status: COMPLETE
