@@ -2,6 +2,15 @@
 
 ## Progress Log
 
+### [Phase7.1] Code review, logging cleanup, v1.0.0 tag
+- Date: 2026-02-26
+- Status: COMPLETE
+- Self-review: all .py files have docstrings, inline comments, logging used in notify.py
+- CODE REVIEW document created: CODE REVIEW-claude-ntfy-monitor-2026Feb25-2051.md
+- Final test run: 6/6 tests pass (python -m pytest tests/ -v)
+- validate_config.py: exits 1 (config.json absent in CI — acceptable)
+- Commit: chore: code review, logging cleanup, v1.0.0 tag
+
 ### [Phase6.1] Complete README and MANUAL STEPS document
 - Date: 2026-02-26
 - Status: COMPLETE
