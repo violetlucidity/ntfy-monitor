@@ -2,6 +2,13 @@
 
 ## Progress Log
 
+### [Phase6.1] Complete README and MANUAL STEPS document
+- Date: 2026-02-26
+- Status: COMPLETE
+- README.md rewritten with all 7 required sections
+- MANUAL STEPS-claude-ntfy-monitor-2026Feb25-2051.md created
+- Commit: docs: complete README and MANUAL STEPS document
+
 ### [Phase5.1] Full test suite for notify.py — all tests passing
 - Date: 2026-02-26
 - Status: COMPLETE
