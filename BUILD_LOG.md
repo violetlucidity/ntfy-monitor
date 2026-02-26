@@ -2,6 +2,13 @@
 
 ## Progress Log
 
+### [Phase3.1] Claude Code hook integration and usage examples
+- Date: 2026-02-26
+- Status: COMPLETE
+- Files created: notify_hooks/ccw_hook.py, examples/example_hook.py (updated), examples/example_scraper.py (updated)
+- ccw_hook.py handles Stop, Notification, PostToolUse (Bash errors only)
+- Commit: feat: Claude Code hook integration and usage examples
+
 ### [Phase2.1] Core notify.py utility
 - Date: 2026-02-26
 - Status: COMPLETE
