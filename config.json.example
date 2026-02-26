@@ -1,0 +1,16 @@
+{
+  "_comment": "Copy this file to config.json and fill in your values. Do NOT commit config.json.",
+  "ntfy": {
+    "topic": "REPLACE_WITH_YOUR_UNIQUE_TOPIC_NAME",
+    "server": "https://ntfy.sh",
+    "_topic_comment": "Choose a hard-to-guess topic name, e.g. 'myname-ccw-alerts-x7k2'. Anyone who knows this name can send you notifications.",
+    "_server_comment": "Leave as https://ntfy.sh unless you are self-hosting ntfy."
+  },
+  "priority": {
+    "info": "default",
+    "success": "default",
+    "warning": "high",
+    "error": "urgent",
+    "manual_step": "high"
+  }
+}
