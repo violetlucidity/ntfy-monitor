@@ -2,6 +2,13 @@
 
 ## Progress Log
 
+### [Phase4.1] First-run setup wizard and config validation script
+- Date: 2026-02-26
+- Status: COMPLETE
+- Files created: first_run_setup.py, validate_config.py
+- validate_config.py exits cleanly with code 1 when config.json is missing (expected)
+- Commit: feat: first-run setup wizard and config validation script
+
 ### [Phase3.1] Claude Code hook integration and usage examples
 - Date: 2026-02-26
 - Status: COMPLETE
